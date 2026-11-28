@@ -1,29 +1,41 @@
 {
-  "generated_at": "2026-11-27T16:34:39+00:00",
+  "generated_at": "2026-11-28T15:26:32+00:00",
   "changes": [
     {
-      "account": "PayPal",
+      "account": "American Express",
       "from": "Tier 1",
       "to": "Tier 2",
+      "score": 75.1
+    },
+    {
+      "account": "PayPal",
+      "from": "Tier 2",
+      "to": "Tier 1",
       "score": 75.5
     },
     {
-      "account": "American Express",
-      "from": "Tier 2",
-      "to": "Tier 1",
-      "score": 76.9
-    },
-    {
-      "account": "Charles Schwab",
+      "account": "Aon",
       "from": "Tier 2",
       "to": "Tier 3",
-      "score": 51.2
+      "score": 52.6
     },
     {
       "account": "AbbVie",
+      "from": "Tier 2",
+      "to": "Tier 3",
+      "score": 52.9
+    },
+    {
+      "account": "The Walt Disney Company",
       "from": "Tier 3",
       "to": "Tier 2",
-      "score": 53.5
+      "score": 53.3
+    },
+    {
+      "account": "Charles Schwab",
+      "from": "Tier 3",
+      "to": "Tier 2",
+      "score": 56.2
     }
   ]
 }
