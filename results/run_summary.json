@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-29T15:28:32",
+  "run_at": "2026-11-30T19:00:55",
   "accounts": 160,
   "industries": 9,
   "avg_score": 53.5,
@@ -12,10 +12,10 @@
   "custom_accounts": 0,
   "storage_backend": "supabase",
   "weights_source": "configured",
-  "tier_changes": 4,
+  "tier_changes": 0,
   "news": {
-    "accounts_with_coverage": 150,
-    "last_collected": "2026-11-29T15:24:39+00:00"
+    "accounts_with_coverage": 151,
+    "last_collected": "2026-11-30T18:56:58+00:00"
   },
   "segmentation": {
     "k": 6,

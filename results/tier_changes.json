@@ -1,29 +1,4 @@
 {
-  "generated_at": "2026-11-29T15:28:32+00:00",
-  "changes": [
-    {
-      "account": "PayPal",
-      "from": "Tier 1",
-      "to": "Tier 2",
-      "score": 75.5
-    },
-    {
-      "account": "American Express",
-      "from": "Tier 2",
-      "to": "Tier 1",
-      "score": 76.0
-    },
-    {
-      "account": "Starbucks",
-      "from": "Tier 2",
-      "to": "Tier 3",
-      "score": 52.8
-    },
-    {
-      "account": "AbbVie",
-      "from": "Tier 3",
-      "to": "Tier 2",
-      "score": 53.4
-    }
-  ]
+  "generated_at": "2026-11-30T19:00:55+00:00",
+  "changes": []
 }
