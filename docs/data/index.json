@@ -2,9 +2,9 @@
   "schema_version": 1,
   "project": "Signal Desk",
   "description": "Versioned snapshots of the scored account universe. Each snapshot is self-describing and reproducible from the repository at its source_commit.",
-  "updated_at": "2026-11-01T12:00:55+00:00",
-  "latest": "2026-11",
-  "count": 3,
+  "updated_at": "2026-12-02T00:18:38+00:00",
+  "latest": "2026-12",
+  "count": 4,
   "snapshots": [
     {
       "id": "2026-09",
@@ -38,6 +38,17 @@
         "Tier 1": 24
       },
       "path": "snapshots/2026-11.json"
+    },
+    {
+      "id": "2026-12",
+      "generated_at": "2026-12-02T00:18:38+00:00",
+      "accounts": 160,
+      "tier_counts": {
+        "Tier 3": 80,
+        "Tier 2": 56,
+        "Tier 1": 24
+      },
+      "path": "snapshots/2026-12.json"
     }
   ]
 }
