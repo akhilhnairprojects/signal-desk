@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-02T02:02:11+00:00",
+  "generated_at": "2026-12-03T06:57:50+00:00",
   "changes": [
     {
-      "account": "FedEx",
+      "account": "The Walt Disney Company",
       "from": "Tier 2",
       "to": "Tier 3",
-      "score": 50.6
-    },
-    {
-      "account": "AbbVie",
-      "from": "Tier 2",
-      "to": "Tier 3",
-      "score": 52.2
+      "score": 53.3
     },
     {
       "account": "Regeneron",
-      "from": "Tier 3",
-      "to": "Tier 2",
-      "score": 53.0
+      "from": "Tier 2",
+      "to": "Tier 3",
+      "score": 53.5
     },
     {
-      "account": "Aon",
+      "account": "FedEx",
       "from": "Tier 3",
       "to": "Tier 2",
-      "score": 53.1
+      "score": 55.5
+    },
+    {
+      "account": "Gilead Sciences",
+      "from": "Tier 3",
+      "to": "Tier 2",
+      "score": 54.1
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-02T02:02:11",
+  "run_at": "2026-12-03T06:57:50",
   "accounts": 160,
   "industries": 9,
-  "avg_score": 53.3,
+  "avg_score": 53.5,
   "tier_counts": {
     "Tier 3": 80,
     "Tier 2": 56,
@@ -14,8 +14,8 @@
   "weights_source": "configured",
   "tier_changes": 4,
   "news": {
-    "accounts_with_coverage": 139,
-    "last_collected": "2026-12-02T01:58:16+00:00"
+    "accounts_with_coverage": 151,
+    "last_collected": "2026-12-03T06:54:09+00:00"
   },
   "segmentation": {
     "k": 6,
