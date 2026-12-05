@@ -1,14 +1,8 @@
 {
-  "generated_at": "2026-12-04T14:43:12+00:00",
+  "generated_at": "2026-12-05T15:32:28+00:00",
   "changes": [
     {
       "account": "American Express",
-      "from": "Tier 1",
-      "to": "Tier 2",
-      "score": 75.2
-    },
-    {
-      "account": "PayPal",
       "from": "Tier 2",
       "to": "Tier 1",
       "score": 75.5
