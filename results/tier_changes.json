@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-05T15:32:28+00:00",
+  "generated_at": "2026-12-06T15:34:29+00:00",
   "changes": [
     {
-      "account": "American Express",
+      "account": "Qualcomm",
+      "from": "Tier 1",
+      "to": "Tier 2",
+      "score": 71.9
+    },
+    {
+      "account": "Charles Schwab",
       "from": "Tier 2",
-      "to": "Tier 1",
-      "score": 75.5
+      "to": "Tier 3",
+      "score": 51.2
+    },
+    {
+      "account": "Capital One",
+      "from": "Tier 3",
+      "to": "Tier 2",
+      "score": 54.6
     }
   ]
 }
