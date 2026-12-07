@@ -1,23 +1,41 @@
 {
-  "generated_at": "2026-12-06T15:34:29+00:00",
+  "generated_at": "2026-12-07T19:05:46+00:00",
   "changes": [
     {
-      "account": "Qualcomm",
+      "account": "PayPal",
       "from": "Tier 1",
       "to": "Tier 2",
-      "score": 71.9
+      "score": 75.5
+    },
+    {
+      "account": "Qualcomm",
+      "from": "Tier 2",
+      "to": "Tier 1",
+      "score": 76.9
+    },
+    {
+      "account": "FedEx",
+      "from": "Tier 2",
+      "to": "Tier 3",
+      "score": 53.1
+    },
+    {
+      "account": "Aon",
+      "from": "Tier 2",
+      "to": "Tier 3",
+      "score": 52.9
+    },
+    {
+      "account": "The Walt Disney Company",
+      "from": "Tier 3",
+      "to": "Tier 2",
+      "score": 53.3
     },
     {
       "account": "Charles Schwab",
-      "from": "Tier 2",
-      "to": "Tier 3",
-      "score": 51.2
-    },
-    {
-      "account": "Capital One",
       "from": "Tier 3",
       "to": "Tier 2",
-      "score": 54.6
+      "score": 56.1
     }
   ]
 }
