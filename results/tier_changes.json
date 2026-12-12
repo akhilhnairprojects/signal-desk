@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-11T23:17:15+00:00",
+  "generated_at": "2026-12-12T22:00:52+00:00",
   "changes": [
     {
-      "account": "PayPal",
-      "from": "Tier 1",
-      "to": "Tier 2",
-      "score": 75.0
+      "account": "Capital One",
+      "from": "Tier 2",
+      "to": "Tier 3",
+      "score": 53.0
     },
     {
-      "account": "Oracle",
-      "from": "Tier 2",
-      "to": "Tier 1",
-      "score": 79.4
+      "account": "Bristol Myers Squibb",
+      "from": "Tier 3",
+      "to": "Tier 2",
+      "score": 54.0
     },
     {
       "account": "Paramount",
-      "from": "Tier 2",
-      "to": "Tier 3",
-      "score": 51.2
+      "from": "Tier 3",
+      "to": "Tier 2",
+      "score": 54.7
     }
   ]
 }
