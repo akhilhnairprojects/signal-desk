@@ -1,23 +1,17 @@
 {
-  "generated_at": "2026-12-13T21:19:55+00:00",
+  "generated_at": "2026-12-15T01:22:20+00:00",
   "changes": [
     {
-      "account": "Uber",
+      "account": "Schneider Electric",
       "from": "Tier 1",
       "to": "Tier 2",
-      "score": 74.3
+      "score": 72.0
     },
     {
-      "account": "PayPal",
+      "account": "Uber",
       "from": "Tier 2",
       "to": "Tier 1",
-      "score": 75.5
-    },
-    {
-      "account": "Bristol Myers Squibb",
-      "from": "Tier 2",
-      "to": "Tier 3",
-      "score": 53.5
+      "score": 79.3
     }
   ]
 }
