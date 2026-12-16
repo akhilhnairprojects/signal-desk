@@ -1,29 +1,4 @@
 {
-  "generated_at": "2026-12-16T02:14:17+00:00",
-  "changes": [
-    {
-      "account": "PayPal",
-      "from": "Tier 1",
-      "to": "Tier 2",
-      "score": 75.5
-    },
-    {
-      "account": "Schneider Electric",
-      "from": "Tier 2",
-      "to": "Tier 1",
-      "score": 77.0
-    },
-    {
-      "account": "Gilead Sciences",
-      "from": "Tier 2",
-      "to": "Tier 3",
-      "score": 53.1
-    },
-    {
-      "account": "Bristol Myers Squibb",
-      "from": "Tier 3",
-      "to": "Tier 2",
-      "score": 54.0
-    }
-  ]
+  "generated_at": "2026-12-16T17:03:59+00:00",
+  "changes": []
 }
