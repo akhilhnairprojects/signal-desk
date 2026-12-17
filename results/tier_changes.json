@@ -1,4 +1,17 @@
 {
-  "generated_at": "2026-12-16T17:03:59+00:00",
-  "changes": []
+  "generated_at": "2026-12-17T12:51:18+00:00",
+  "changes": [
+    {
+      "account": "Toyota (Americas)",
+      "from": "Tier 2",
+      "to": "Tier 3",
+      "score": 53.2
+    },
+    {
+      "account": "Regeneron",
+      "from": "Tier 3",
+      "to": "Tier 2",
+      "score": 53.5
+    }
+  ]
 }
