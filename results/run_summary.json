@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-17T12:51:18",
+  "run_at": "2026-12-18T12:30:27",
   "accounts": 160,
   "industries": 9,
   "avg_score": 53.6,
@@ -15,7 +15,7 @@
   "tier_changes": 2,
   "news": {
     "accounts_with_coverage": 153,
-    "last_collected": "2026-12-17T12:47:25+00:00"
+    "last_collected": "2026-12-18T12:26:32+00:00"
   },
   "segmentation": {
     "k": 6,

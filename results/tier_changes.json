@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T12:51:18+00:00",
+  "generated_at": "2026-12-18T12:30:27+00:00",
   "changes": [
     {
-      "account": "Toyota (Americas)",
+      "account": "Bristol Myers Squibb",
       "from": "Tier 2",
       "to": "Tier 3",
-      "score": 53.2
+      "score": 53.1
     },
     {
-      "account": "Regeneron",
+      "account": "Toyota (Americas)",
       "from": "Tier 3",
       "to": "Tier 2",
-      "score": 53.5
+      "score": 53.8
     }
   ]
 }
