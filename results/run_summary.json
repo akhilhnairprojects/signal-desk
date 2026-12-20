@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-19T11:52:55",
+  "run_at": "2026-12-20T11:59:31",
   "accounts": 160,
   "industries": 9,
-  "avg_score": 53.6,
+  "avg_score": 53.7,
   "tier_counts": {
     "Tier 3": 80,
     "Tier 2": 56,
@@ -12,10 +12,10 @@
   "custom_accounts": 0,
   "storage_backend": "supabase",
   "weights_source": "configured",
-  "tier_changes": 4,
+  "tier_changes": 0,
   "news": {
-    "accounts_with_coverage": 151,
-    "last_collected": "2026-12-19T11:48:54+00:00"
+    "accounts_with_coverage": 152,
+    "last_collected": "2026-12-20T11:55:41+00:00"
   },
   "segmentation": {
     "k": 6,

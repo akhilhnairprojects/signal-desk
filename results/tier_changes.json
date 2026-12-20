@@ -1,29 +1,4 @@
 {
-  "generated_at": "2026-12-19T11:52:55+00:00",
-  "changes": [
-    {
-      "account": "Paramount",
-      "from": "Tier 2",
-      "to": "Tier 3",
-      "score": 51.2
-    },
-    {
-      "account": "Regeneron",
-      "from": "Tier 2",
-      "to": "Tier 3",
-      "score": 53.1
-    },
-    {
-      "account": "Texas Instruments",
-      "from": "Tier 3",
-      "to": "Tier 2",
-      "score": 54.6
-    },
-    {
-      "account": "Bristol Myers Squibb",
-      "from": "Tier 3",
-      "to": "Tier 2",
-      "score": 53.7
-    }
-  ]
+  "generated_at": "2026-12-20T11:59:31+00:00",
+  "changes": []
 }
