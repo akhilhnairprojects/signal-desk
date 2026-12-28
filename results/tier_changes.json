@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-27T13:02:29+00:00",
+  "generated_at": "2026-12-28T16:15:06+00:00",
   "changes": [
     {
-      "account": "Schneider Electric",
+      "account": "Atlassian",
       "from": "Tier 1",
       "to": "Tier 2",
-      "score": 72.0
+      "score": 75.0
     },
     {
-      "account": "Atlassian",
+      "account": "Schneider Electric",
       "from": "Tier 2",
       "to": "Tier 1",
-      "score": 75.0
+      "score": 77.0
     }
   ]
 }
